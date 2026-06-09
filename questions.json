@@ -1,0 +1,84 @@
+{
+  "heading": "G10Essay Writing Part 1(MCQ)",
+  "topics": [
+    {
+      "heading": "Essay Writing Part 1(MCQ)",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the sentence using the correct word",
+      "<br><i><b>The new recycling programme introduced by the council greatly _________ the pollution problem in the neighbourhood by reducing unnecessary waste.</b></i>"
+    ],
+    "options": [
+      { "text": "Evinces" },
+      { "text": "Emanation" },
+      { "text": "Ameliorates" },
+      { "text": "Drive the nail that will go" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the proverb:<br> <b>“Necessity will drive a man through iron”</b>?"
+    ],
+    "options": [
+      { "text": "People become stronger only through physical labour." },
+      { "text": "Difficult circumstances force people to do things they normally would not attempt." },
+      { "text": "Iron tools are necessary for survival and success." },
+      { "text": "People should avoid dangerous situations whenever possible." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which sentence correctly uses the word <b>“Evinces”</b>?"
+    ],
+    "options": [
+      { "text": "The scientist’s calm response evinces her confidence and experience during the crisis." },
+      { "text": "The storm evinces across the valley before reaching the coastline." },
+      { "text": "His speech was an evinces of political ambition and authority." },
+      { "text": "The mechanic evinces the damaged engine with new parts yesterday." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What does the idiom <b>“Drive the nail that will go”</b> mean?"
+    ],
+    "options": [
+      { "text": "Focus your efforts on tasks that can realistically succeed." },
+      { "text": "Always complete every task, regardless of difficulty." },
+      { "text": "Use force whenever facing opposition or disagreement." },
+      { "text": "Repair problems immediately before they become serious." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Complete the sentence using the correct option",
+      "<br><i><b>The strange glow surrounding the ancient sculpture seemed like an _________ of light rather than an ordinary reflection from the candles nearby.</b></i>"
+    ],
+    "options": [
+      { "text": "Ameliorates" },
+      { "text": "Evinces" },
+      { "text": "Necessity will drive a man through iron" },
+      { "text": "Emanation" }
+    ],
+    "answer": 3
+  }
+
+
+]
+
+
+
+
+    }
+  ]
+}
